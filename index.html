@@ -1,0 +1,39 @@
+﻿<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#2c2933">
+<title>Robot Form Atlas — 科幻电影机器人造型研究</title>
+<link rel="icon" href="data:,">
+<link rel="preload" href="Fonts/方正小标宋简.TTF" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<script type="importmap">{"imports":{"three":"./js/vendor/three.module.min.js"}}</script>
+</head>
+<body>
+<nav id="nav" class="nav" aria-label="主导航"><button class="logo" data-gallery aria-label="返回首页">RFA<span> / 09</span></button><div class="navlinks"><button data-gallery>ATLAS</button><button data-timeline>TIMELINE</button><button data-list>INDEX</button><button id="aboutNav">ABOUT</button></div></nav>
+<div id="gallery" aria-label="三维环形展厅"><div id="veil"></div></div><div class="noise"></div>
+<main id="gui" class="gui">
+
+<div class="hint"><span id="hint1">SCROLL OR DRAG TO MOVE THROUGH TIME</span><span id="hint2">CLICK A POSTER TO VIEW THE STUDY</span><button id="openStudyButton" hidden>OPEN THE STUDY ↗</button></div>
+<div class="toggle"><button data-gallery class="active">ATLAS</button><button data-list>INDEX</button></div>
+<div class="caption"><h1>ROBOT FORM ATLAS</h1><p>科幻电影中的机器人造型设计演变与家族化语言研究</p></div>
+
+</main>
+<div id="openPill">OPEN THE STUDY</div>
+<section id="list" class="panel" aria-hidden="true" inert><div class="page-heading"><h2>INDEX <span>研究目录</span></h2></div><div id="filters" class="filters" aria-label="时段筛选"></div><div id="listGrid"></div></section>
+<section id="study" class="panel" aria-hidden="true" inert><div class="study-wrap"><div class="study-left"><div class="sticky"><div id="heroArt" class="hero-art art" role="img"></div><div class="study-navigation desktop-nav"><button data-adjacent="-1">← 上一项</button><button data-gallery>返回展厅</button><button data-adjacent="1">下一项 →</button></div></div></div><div class="study-right"><div id="details"></div><div id="pdfReader" class="pdf-reader"><div class="pdf-toolbar"><output id="pageNumber" aria-label="当前页数">0 / 0</output><button data-pdf="full">全屏</button></div><div class="pdf-scroll" tabindex="0" aria-label="PDF 连续阅读区"><div class="pdf-status" role="status"></div><div class="pdf-pages"></div></div></div></div><div class="study-navigation mobile-nav"><button data-adjacent="-1">← 上一项</button><button data-gallery>返回展厅</button><button data-adjacent="1">下一项 →</button></div></div><div class="related"><h3>RELATED STUDIES <span>/ 相邻研究</span></h3><div id="relatedRow" class="cards"></div></div></section>
+<section id="about" class="panel" aria-hidden="true" inert><div class="about-content"><span class="eyebrow">ABOUT / 课程说明</span><h2>一种造型，<br>一个时代。</h2><p>本课程以1927年至2023年的科幻电影机器人为研究对象，从整体形态、局部特征、机械结构、运动方式、材质与色彩等方面分析机器人造型的历史演变，并尝试归纳不同电影作品中的家族化设计语言。</p><button class="back" data-gallery>← 返回展厅</button></div></section>
+<script>
+if (location.protocol === 'file:') {
+  const notice = document.createElement('div');
+  notice.setAttribute('role', 'alert');
+  notice.style.cssText = 'position:fixed;z-index:100;top:24%;left:50%;transform:translateX(-50%);width:min(520px,90vw);padding:28px;background:#231f29;color:#f2ece2;border:1px solid rgba(242,236,226,.35);line-height:1.9;box-sizing:border-box';
+  notice.innerHTML = '<strong>请通过“启动网站.cmd”打开网站</strong><p>请回到 MovieWebsite 文件夹，双击“启动网站.cmd”。它会启动本地服务并自动打开浏览器，使用期间请保留启动窗口。</p><a href="http://127.0.0.1:8000" style="text-decoration:underline">服务已启动？点击进入网站 →</a>';
+  document.body.appendChild(notice);
+} else {
+  const script = document.createElement('script');
+  script.type = 'module';
+  script.src = 'js/hall.js';
+  document.body.appendChild(script);
+}
+</script>
+</body></html>
