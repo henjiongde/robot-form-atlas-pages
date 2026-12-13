@@ -1,4 +1,3 @@
-
 import * as THREE from 'three';
 import {projects,periods} from '../data/projects.js';
 import {PDFReader} from './pdf-reader.js';
